@@ -1,0 +1,6 @@
+{
+  "name": "Scholara — AI College Study Assistant",
+  "description": "Full-stack AI-powered learning platform for college students with PDF RAG chat, structured notes, MCQ generation, interactive quizzes, exam answers, and academic analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
